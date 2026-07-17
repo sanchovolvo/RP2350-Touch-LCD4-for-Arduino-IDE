@@ -1,0 +1,16 @@
+RP2350_Touch_LCD4	KEYWORD1
+UiApp	KEYWORD1
+UiButton	KEYWORD1
+Ui	KEYWORD1
+begin	KEYWORD2
+addApp	KEYWORD2
+gotoHome	KEYWORD2
+gotoApp	KEYWORD2
+fillRect	KEYWORD2
+drawTextCentered	KEYWORD2
+clearContent	KEYWORD2
+setScreenTimeout	KEYWORD2
+wakeScreen	KEYWORD2
+noteActivity	KEYWORD2
+lcd_set_brightness	KEYWORD2
+touch_get	KEYWORD2

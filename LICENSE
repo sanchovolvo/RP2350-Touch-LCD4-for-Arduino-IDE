@@ -2,6 +2,14 @@ MIT License
 
 Copyright (c) 2026 sanchovolvo
 
+Applies to the original framework code in this repository
+(ui.h, ui.cpp, board_pins.h, lcd_st7701.h/.c [framework parts],
+touch_gt911.h/.cpp [framework parts], the example applications in
+RP2350_Touch_LCD4_Base.ino, and all documentation).
+
+Third-party components (Waveshare demo code, STMicroelectronics fonts)
+are NOT covered by this license — see THIRD_PARTY_NOTICES.md.
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
